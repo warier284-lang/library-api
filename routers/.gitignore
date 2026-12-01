@@ -1,0 +1,25 @@
+#venv
+venv/
+.venv/
+env/
+
+#python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+#bd
+*.db
+*.sqlite3
+
+#secrets
+.env
+
+#docker
+*.log
+
+#tests
+.pytest_cache/
+
+#vs code
+.vscode/
